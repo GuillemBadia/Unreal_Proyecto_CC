@@ -1,0 +1,12 @@
+[20916:15928:1209/160317.554:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20916:27072:1209/160317.602:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[20916:15928:1209/160317.636:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[8824:26732:1209/160328.659:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3D12F920F5A8F456EB70270664C8E7BD will be ignored
+[19768:12456:1209/160352.311:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19768:12528:1209/160352.333:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19768:12528:1209/160352.333:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19768:12528:1209/160352.333:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22200:3744:1209/160355.732:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 35
+[22200:3744:1209/160356.385:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 43
+[12636:10032:1209/160357.240:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[12636:10032:1209/160357.240:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
