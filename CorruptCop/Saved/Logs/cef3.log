@@ -1,11 +1,5 @@
-[20100:20108:1209/175717.380:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[20100:15276:1209/175717.588:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[20100:20108:1209/175717.676:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[24676:24680:1209/175723.168:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-67E621375DE4BBC79BE44AF25CC04919 will be ignored
-[24620:24752:1209/175724.057:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[24620:24816:1209/175724.106:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[24620:24816:1209/175724.107:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[24620:24816:1209/175724.108:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[18296:1120:1209/175726.882:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[18296:1120:1209/175726.882:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[20100:20108:1209/175911.656:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[25912:8112:1209/180155.926:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[25912:7772:1209/180155.978:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[25912:8112:1209/180156.027:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[13884:15404:1209/180200.391:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3EED888F762FDD143935DA404A1065A3 will be ignored
+[25912:8112:1209/182631.331:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
